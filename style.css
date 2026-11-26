@@ -1,0 +1,29 @@
+:root {
+    --primary-purple: #4A154B;
+    --accent-yellow: #f59e0b;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #111827 0%, #1f2937 50%, #374151 100%);
+    border-bottom: 4px solid var(--accent-yellow);
+}
+
+.profile-img-container img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
